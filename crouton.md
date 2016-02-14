@@ -28,8 +28,8 @@ sudo sh -e ~/Downloads/crouton -u -n precise
 sudo delete-chroot chrootname 可以卸载掉这个系统。
 
 备份：
-sudo edit-chroot -b precise   我装的是12.04
-trusty是14.04，根据安装的版本不同有所不同，备份文件放在Downloads文件夹，建议将这个*.tar.gz通过U盘复制到别的地方去或者上传到网盘中，因为博主经常对chromeOS进行powerwash，存放的所有文件会被清空。
+sudo edit-chroot -b precise   备份文件放在Downloads文件夹
+sudo edit-chroot -b precise -f dir
 
 恢复：
 sudo sh ~/Downloads/crouton -f ~/Downloads/*.tar.gz
