@@ -1,13 +1,15 @@
 crouton
 
+开发者模式：
+esc+F3，power
+注意设置root密码
+
+设置chronos密码
+ctrl+alt+F3
+login as root
 
 安装：
 sudo sh ～/Download/crouton -t 
-
-
-
-
-
 
 启动：
 
